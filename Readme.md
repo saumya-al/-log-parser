@@ -1,0 +1,1 @@
+this repo contains parsing logic for the log files for the server, to generate a fingerprint of the user journey across a full day. 
